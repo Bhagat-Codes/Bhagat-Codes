@@ -5,11 +5,11 @@
 
 I'm a Computer Science and Engineering graduate-in-progress, passionate about software development and problem-solving.
 
-- 💻 Learning Java and Data Structures & Algorithms
-- 🚀 Exploring Backend Development
-- 🤖 Developing an AI-Based Plant Disease Detection System
-- 🧠 Practicing problem-solving and coding challenges
-- 📍 Coimbatore, India
+-  Learning Java and Data Structures & Algorithms
+-  Exploring Backend Development
+-  Developing an AI-Based Plant Disease Detection System
+-  Practicing problem-solving and coding challenges
+-  Coimbatore, India
 
 ### Technical Skills
 
@@ -20,8 +20,8 @@ I'm a Computer Science and Engineering graduate-in-progress, passionate about so
 
 ### Featured Projects
 
-- 🌱 AI-Based Plant Disease Detection System
-- 💻 Personal Portfolio Website
+-  AI-Based Plant Disease Detection System
+-  Personal Portfolio Website
 
 ### Connect With Me
 
