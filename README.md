@@ -1,5 +1,5 @@
 
-# Hi, I'm Bhagat K B! 👋
+# Hi, I'm Bhagat K B! 
 
 ### Aspiring Software Engineer | Java Developer
 
